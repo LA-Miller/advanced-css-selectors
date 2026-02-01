@@ -19,7 +19,7 @@ div p:first-child {
     font-style: italic;
 }
 
-div:nth-of-type(2) p {
+div:nth-of-type(2) p:not(:first-child) {
     color: white;
 }
 
